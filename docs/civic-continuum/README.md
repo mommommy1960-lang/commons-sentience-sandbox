@@ -9,7 +9,7 @@ This page is designed as the first stop for reviewers, collaborators, educators,
 - [Public organizational verification](./ORGANIZATIONAL_VERIFICATION.md)
 - [Accountable organizational structure](./governance/ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md)
 - [Public contact, correction, and escalation procedure](./governance/PUBLIC_CORRECTION_AND_CONTACT_PROCEDURE.md)
-- [Reviewer dashboard](./DR_THOMAS_REVIEW_DASHBOARD.md)
+- [Reviewer dashboard](./GOVERNANCE_REVIEW_DASHBOARD.md)
 - [Execution queue: software to laboratory](./EXECUTION_QUEUE.md)
 - [Build-readiness program](./BUILD_READINESS_PROGRAM.md)
 - [Evidence and activity log](./evidence/evidence-log.md)

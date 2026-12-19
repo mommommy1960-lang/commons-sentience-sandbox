@@ -120,7 +120,7 @@ Silence is appropriate when no action is due. External messages, contracts, spen
 
 ## Current controlled decisions
 
-- Do not contact Dr. Thomas until formal registration, domain infrastructure, and accountable organizational structure are complete and independently verifiable.
+- Do not contact the prospective reviewer until formal registration, domain infrastructure, and accountable organizational structure are complete and independently verifiable.
 - Do not send generic follow-ups to reviewers or institutions without a substantive update.
 - Do not release Crowned Coil production-ready geometry merely because a supplier requested it.
 - Do not add optional third-party review-bot secrets to core projects.

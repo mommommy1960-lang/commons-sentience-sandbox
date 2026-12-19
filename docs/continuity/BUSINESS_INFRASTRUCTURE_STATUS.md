@@ -1,6 +1,6 @@
 # Business Infrastructure Status — The Commons Initiative
 
-> **Correction — October 14, 2026:** This September 14 preparation record is historical. The working organization is **Civic Continuum**, and current [organizational verification](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md) documents civiccontinuum.org and contact@civiccontinuum.org; the earlier domain-pending description is superseded. Washington formation, UBI and business licensing remain open in the current evidence set. Use the [current readiness meter](../civic-continuum/DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md) for status. The proposed name, fees, funding and legal steps below are not fresh registry or legal verification. CERL descriptions must be reconciled against each applicable license text; this historical notice does not revoke earlier grants. No filing, payment, tax election or IP assignment was performed by this correction.
+> **Correction — October 14, 2026:** This September 14 preparation record is historical. The working organization is **Civic Continuum**, and current [organizational verification](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md) documents civiccontinuum.org and contact@civiccontinuum.org; the earlier domain-pending description is superseded. Washington formation, UBI and business licensing remain open in the current evidence set. Use the [current readiness meter](../civic-continuum/ORGANIZATIONAL_READINESS_METER.md) for status. The proposed name, fees, funding and legal steps below are not fresh registry or legal verification. CERL descriptions must be reconciled against each applicable license text; this historical notice does not revoke earlier grants. No filing, payment, tax election or IP assignment was performed by this correction.
 
 
 **Date:** 2026-09-14  
@@ -29,7 +29,7 @@ Licensed under Commons Ethical Research License (CERL-1.0, Non-Commercial, Non-D
 - [x] Maya Node README refocused so reviewers see the due-diligence path first.
 - [x] Partner IP and manufacturing boundary policy published.
 - [x] Organizational verification packet prepared for external diligence.
-- [x] Focused START HERE message sent to Dr. Thomas Ainsworth.
+- [x] Focused START HERE message sent to the prospective reviewer.
 - [x] SAGE non-confidential manufacturing estimate brief prepared and sent to Minewing.
 - [x] Outside-manufacturer authorization limited to quotation / preliminary estimate only.
 

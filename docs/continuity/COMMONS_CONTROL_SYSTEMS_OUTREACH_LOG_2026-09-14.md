@@ -8,7 +8,7 @@ First-wave outreach was sent directly from the founder's connected Gmail account
 ## Sent
 
 1. AI Govern Consulting - partnership/referral inquiry.
-2. Human-Centered AI Governance Institute - research/referral collaboration inquiry.
+2. AI governance organization - research/referral collaboration inquiry.
 3. AI TrustLayer - complementary governance boundary review partnership inquiry.
 4. Centience - AI/technology governance referral partnership inquiry.
 5. Corner Alliance - public-sector AI governance collaboration inquiry.

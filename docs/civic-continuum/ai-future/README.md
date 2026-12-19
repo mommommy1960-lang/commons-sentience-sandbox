@@ -2,9 +2,9 @@
 
 ## External review entry point
 
-This page organizes the Commons Initiative AI-governance research for external technical review, including the diligence priorities identified by Dr. Thomas Ainsworth: authority, revocation, auditability, meaningful human control, and accountable organizational structure.
+This page organizes the Commons Initiative AI-governance research for external technical review, including the diligence priorities used for organizational preparation: authority, revocation, auditability, meaningful human control, and accountable organizational structure.
 
-This is not an endorsement by Dr. Ainsworth or the Human-Centered AI Governance Institute. The Commons Initiative's business-registration, domain-infrastructure, and organizational-accountability gates remain open and are tracked separately in the [organizational readiness meter](../DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md).
+This is not an endorsement by any external reviewer or institution. The Commons Initiative's business-registration, domain-infrastructure, and organizational-accountability gates remain open and are tracked separately in the [organizational readiness meter](../ORGANIZATIONAL_READINESS_METER.md).
 
 ## Central proposition
 

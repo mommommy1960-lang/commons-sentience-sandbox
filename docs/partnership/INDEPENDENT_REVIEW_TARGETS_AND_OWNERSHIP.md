@@ -21,7 +21,6 @@ Use a written review agreement stating:
 
 A Gmail search of sent mail found recent outreach to:
 
-- Dr. Ainsworth / HCAI Governance;
 - Allen Institute for AI (AI2);
 - University of Washington Aeronautical Laboratory;
 - UW Mechanical Test Lab;

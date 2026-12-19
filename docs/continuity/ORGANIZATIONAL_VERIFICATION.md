@@ -1,6 +1,6 @@
 # The Commons Initiative — Organizational Verification
 
-> **Canonical-source correction — October 14, 2026:** Use the [current Civic Continuum organizational verification page](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md), [readiness meter](../civic-continuum/DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md), and [current governance framework](../civic-continuum/governance/ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md). This September snapshot is retained as history. Its pending-domain fields are superseded; its state-formation gate remains open. Personal continuity material is private and must not be restored publicly to satisfy an obsolete link. Current public records are documentation, not a fresh official-registry or contact-delivery check.
+> **Canonical-source correction — October 14, 2026:** Use the [current Civic Continuum organizational verification page](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md), [readiness meter](../civic-continuum/ORGANIZATIONAL_READINESS_METER.md), and [current governance framework](../civic-continuum/governance/ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md). This September snapshot is retained as history. Its pending-domain fields are superseded; its state-formation gate remains open. Personal continuity material is private and must not be restored publicly to satisfy an obsolete link. Current public records are documentation, not a fresh official-registry or contact-delivery check.
 
 
 **Verification status:** PRE-FORMATION / PARTIALLY VERIFIABLE  
@@ -22,7 +22,7 @@ This page is designed to become the single public starting point for independent
 ## Governance
 
 - [Accountable Organizational Structure](./ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md)
-- [Thomas Gate readiness tracker](./THOMAS_GATE.md)
+- [Organizational readiness tracker](./ORGANIZATIONAL_READINESS_GATE.md)
 - [Continuity index](./README.md)
 - [Start Here — Next Bruce](./START_HERE_NEXT_BRUCE.md)
 - [Master Work and Publishing To-Do](./MASTER_WORK_AND_PUBLISHING_TODO.md)

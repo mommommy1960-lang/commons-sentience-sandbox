@@ -74,7 +74,7 @@ No claim is upgraded without a source, date, version, and verification path.
 - Add the official domain and role-based email.
 - Recheck every repository link.
 - Add version history and an independent outsider-verification date.
-- Only then prepare the Dr. Thomas Ainsworth follow-up.
+- Only then prepare the organizational follow-up.
 
 **Owner:** Mya P. Brown  
 **Version:** 1.0  

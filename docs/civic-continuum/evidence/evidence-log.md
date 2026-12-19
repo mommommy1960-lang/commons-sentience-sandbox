@@ -57,7 +57,7 @@ Completed:
 - Defined builder and funder handoff packets.
 - Applied the framework to Maya Node, Consent Token, SAGE, the curriculum, the measurement bench, Crowned Coil, Aurora, and Flux Drive.
 - Added the reviewer dashboard with evidence-stage meters for all 50 registered projects.
-- Updated the Maya Node diligence page so Dr. Thomas's existing link reaches the broader Civic Continuum workbench.
+- Updated the Maya Node diligence page so the existing link reaches the broader Civic Continuum workbench.
 - Preserved the boundary between paper feasibility, simulation, prototype readiness, independent validation, and physical product status.
 
 Failure/limitation preserved:
@@ -141,7 +141,7 @@ Next gate:
 
 Email review confirms that outreach is already active rather than merely planned:
 - Partnership and referral inquiries were sent to multiple AI-governance and automation organizations.
-- A focused technical-diligence index was sent to Dr. Thomas Ainsworth.
+- A focused technical-diligence index was sent to the prospective reviewer.
 - A curriculum-pilot inquiry was sent to Seattle Colleges.
 - Business Impact NW replied with free coaching registration and class/resource links.
 - Minewing and Crowned Coil manufacturing conversations are active; Crowned Coil's supplier reported that the NDA was previously attached and still requires an STP/CAD file or paid drawing work before quoting.
@@ -160,7 +160,7 @@ Completed:
 - Classified 21 uploaded Word files into 16 unique document bodies.
 - Preserved exact duplicates, overlapping series, missing Volume XVI, and unresolved Volume IV placement instead of silently renumbering the archive.
 - Added a canonical index, archive audit, claim-evidence ledger, corrected engineering edition, speculative research edition, and six-gate implementation program.
-- Added a Dr. Thomas review path organized around authority, revocation, auditability, meaningful human control, and accountable organizational structure.
+- Added a governance review path organized around authority, revocation, auditability, meaningful human control, and accountable organizational structure.
 - Implemented a dependency-free reference core for scoped grants, expiry, revocation, freeze, reviewed restoration, hash-chained auditing, and bounded moral memory.
 - Ran eight automated tests: 8 passed, 0 failed.
 

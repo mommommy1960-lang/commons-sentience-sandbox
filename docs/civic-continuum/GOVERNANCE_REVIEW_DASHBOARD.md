@@ -14,11 +14,11 @@ This is a public progress link only. Existing organizational verification and co
 
 This dashboard gives a reviewer a fast, honest view of what exists, what is being built, and what still requires independent work. It is a progress map, not a claim that every concept is a functioning product.
 
-## October 14, 2026 — related progress for Dr. Thomas Ainsworth
+## October 14, 2026 — related progress for the prospective reviewer
 
 Today's completed customer-focus, pitch, demonstration and evidence work prepared for **Juan Antonio Garcia** is documented in the existing public [Juan Antonio Garcia business-review tracker](https://github.com/mommommy1960-lang/maya-node/blob/main/docs/JUAN_ANTONIO_GARCIA_BUSINESS_REVIEW.md) and [dated customer-demo update](https://github.com/mommommy1960-lang/maya-node/blob/main/docs/CUSTOMER_DEMOS_AND_ASSIGNMENT_UPDATE_2026-10-14.md).
 
-These links make the broader progress available from Dr. Thomas Ainsworth's review area. This work was prepared for Juan's assignment, not requested or approved by Dr. Ainsworth. The organizational verification gate remains open.
+These links make the broader progress available from the governance review area. This work was prepared for Juan's assignment, not requested or approved by the prospective reviewer. The organizational verification gate remains open.
 
 ## Latest development and outreach — October 9, 2026
 
@@ -48,13 +48,13 @@ The [existing START HERE reviewer doorway](https://github.com/mommommy1960-lang/
 - Located close fiber-optic automotive-panel prior art. The broad idea of a flexible fiber-optic vehicle panel is not represented as newly established; any protectable improvement requires claim-specific review.
 - Kept protected geometry, supplier terms, fabrication drawings, credentials, patent-sensitive variants, and security-sensitive implementation outside the public repository.
 
-## Dr. Thomas readiness meter
+## Organizational readiness meter
 
-The three organizational conditions are tracked in a separate, evidence-scored checklist: [Dr. Thomas Organizational Readiness Meter](./DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md). The current score remains **15 of 18 verified checks (83%)**. On November 18, 2026, the founder reported that the Washington business-license application had recently been submitted; its confirmation/receipt and issuance are not independently verified. Formal Washington formation and UBI remain open, and the issued-license evidence check remains open. The overall gate is not complete and must not be represented as approval or independent verification.
+The three organizational conditions are tracked in a separate, evidence-scored checklist: [Organizational Readiness Meter](./ORGANIZATIONAL_READINESS_METER.md). The current score remains **15 of 18 verified checks (83%)**. On November 18, 2026, the founder reported that the Washington business-license application had recently been submitted; its confirmation/receipt and issuance are not independently verified. Formal Washington formation and UBI remain open, and the issued-license evidence check remains open. The overall gate is not complete and must not be represented as approval or independent verification.
 
 ## Organizational verification gate
 
-Dr. Thomas Ainsworth asked that substantive collaboration wait until three items can be independently verified:
+The readiness checklist requires independent verification of three items:
 
 1. formal business registration;
 2. business-domain infrastructure; and
@@ -167,7 +167,6 @@ Flux Drive is not independently validated propulsion. Aurora is not a validated 
 | Name | Professional title or role | Organization | Official website |
 |---|---|---|---|
 | Juan Antonio Garcia (listed publicly as Juan Garcia) | Certified Business Advisor | Washington Small Business Development Center (Washington SBDC), hosted by Washington State University | [Official adviser profile](https://wsbdc.org/advisors/juan-garcia/) · [Washington SBDC](https://wsbdc.org/) |
-| Dr. Thomas Edward Ainsworth | Founder and Principal Consultant | Human-Centered AI Governance Institute LLC | [Institute](https://hcaigovernance.org/) · [Official leadership profile](https://hcaigovernance.org/about/) |
 | Ricky Yuan | Electronics solutions and integrated manufacturing; SAGE Phase 1 feasibility contact | Minewing | [Minewing official website](https://www.minewingems.com/) · [Public professional profile](https://www.linkedin.com/in/ricky-yuan-9aa1b4375/) |
 
 These are their professional affiliations. Civic Continuum's materials for review do not imply organizational endorsement, partnership or technical approval.

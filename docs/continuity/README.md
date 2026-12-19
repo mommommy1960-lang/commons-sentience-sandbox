@@ -14,9 +14,9 @@ The [public homepage](https://civic-continuum.myqueen1960.chatgpt.site/) now pre
 
 > **Correction and current reading order — October 14, 2026:** This index's September status and personal-handoff reading order below are historical. Personal continuity records were relocated privately; they are intentionally absent from public main. Do not recreate public copies. Current working identity is **Civic Continuum**. Use these current public entry points:
 >
-> 1. [Reviewer dashboard](../civic-continuum/DR_THOMAS_REVIEW_DASHBOARD.md)
+> 1. [Reviewer dashboard](../civic-continuum/GOVERNANCE_REVIEW_DASHBOARD.md)
 > 2. [Organizational verification](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md)
-> 3. [Evidence-scored organizational readiness](../civic-continuum/DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md)
+> 3. [Evidence-scored organizational readiness](../civic-continuum/ORGANIZATIONAL_READINESS_METER.md)
 > 4. [Accountable organizational structure](../civic-continuum/governance/ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md)
 > 5. [Partner progress feed](./PARTNER_LIVE_UPDATE_FEED.md)
 >

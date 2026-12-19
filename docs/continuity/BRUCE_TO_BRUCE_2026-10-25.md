@@ -33,7 +33,7 @@
 ## The real remaining blockers
 - Authenticated hosted session needed to verify the current product path and deletion behavior.
 - Founder must choose and approve concrete retention terms, a monitored incident channel, primary/backup owners, and response expectations. The assistant must not invent contact details or operational promises.
-- One suitable low-risk business must explicitly opt in to a written scope. The standing outreach protocol requires checking prior correspondence/receipts, protecting both parties, and obtaining explicit confirmation of the public/synthetic/separate-account starting scope. Do not contact held contacts or Dr. Thomas until the relevant prior hold/receipt is reviewed.
+- One suitable low-risk business must explicitly opt in to a written scope. The standing outreach protocol requires checking prior correspondence/receipts, protecting both parties, and obtaining explicit confirmation of the public/synthetic/separate-account starting scope. Do not contact held contacts or the prospective reviewer until the relevant prior hold/receipt is reviewed.
 - Tests need explicit evidence for hosted end-to-end behavior, deletion, and receipt completeness, beyond the configured CI suite.
 - No authorized Gmail send tool is available in this session. Do not claim email was sent; do not substitute Outlook when Gmail is the required mailbox. Do not request passwords, one-time codes, API keys, or recovery codes.
 
@@ -71,7 +71,7 @@ Approved baseline: 30-day retention target; backup expiry target within 30 addit
 - SBDC receipt / eCenter exception confirmation: Gmail was expected source, but connector is unavailable; user prefers written contact and no phone calls.
 - AI University: Hugging Face Deep Reinforcement Learning course certificate verification/submission remains pending.
 - Juan/JAUN: draft outreach about Maya Node/Cloudflare unauthorized/blank-page issue; do not claim sent.
-- Dr. Thomas: separate stakeholder; review existing notes before contact.
+- the prospective reviewer: separate stakeholder; review existing notes before contact.
 
 
 ## Conversation checkpoint — October 25, 2026 (user explicitly asked to save this)

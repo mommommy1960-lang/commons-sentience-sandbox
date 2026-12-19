@@ -26,7 +26,7 @@ The official domain is registered and controlled, resolves to the public GitHub 
 - [Accountable Organizational Structure](./governance/ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md)
 - [Public Contact, Correction, and Escalation Procedure](./governance/PUBLIC_CORRECTION_AND_CONTACT_PROCEDURE.md)
 - [AI Governance and Accountability Evidence Map](./AI_GOVERNANCE_ACCOUNTABILITY_EVIDENCE_MAP_2026-09-21.md)
-- [Dr. Thomas Organizational Readiness Meter](./DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md)
+- [Organizational Readiness Meter](./ORGANIZATIONAL_READINESS_METER.md)
 - [Evidence and activity log](./evidence/evidence-log.md)
 
 ## Technical and research verification
@@ -40,4 +40,4 @@ Repository history may establish provenance, implementation, and defined test re
 
 ## Independent-verification boundary
 
-An outsider can independently reach the domain, inspect HTTPS, use the official contact channel, and review the published governance and repository history. Formal Washington registration and UBI remain incomplete. The founder reports that the business-license application was recently submitted, but its confirmation/receipt and any issued license are not yet independently verifiable. Civic Continuum will not tell Dr. Thomas Ainsworth or any other reviewer that all three requested gates are complete until those public records exist and the outsider-verification test passes.
+An outsider can independently reach the domain, inspect HTTPS, use the official contact channel, and review the published governance and repository history. Formal Washington registration and UBI remain incomplete. The founder reports that the business-license application was recently submitted, but its confirmation/receipt and any issued license are not yet independently verifiable. Civic Continuum will not tell any reviewer that all three requested gates are complete until those public records exist and the outsider-verification test passes.

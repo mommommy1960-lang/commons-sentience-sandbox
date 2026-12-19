@@ -116,4 +116,4 @@ Before sharing protected material, using live data, building integrations, or be
 >
 > For the first exchange, we'd keep to public information, synthetic examples, and separate accounts, under our mutual collaboration boundaries: https://github.com/mommommy1960-lang/commons-sentience-sandbox/blob/main/docs/continuity/PUBLIC_COLLABORATION_BOUNDARIES.md
 
-**Internal handling note:** personalize the request for the recipient's actual role. Do not mass-email. Check existing correspondence/receipts before contacting anyone again. Do not contact Dr. Thomas until the prior hold is reviewed and current permission is clear. This document is a reusable packet, not a record that anyone has been contacted or agreed to participate.
+**Internal handling note:** personalize the request for the recipient's actual role. Do not mass-email. Check existing correspondence/receipts before contacting anyone again. Do not contact the prospective reviewer until the prior hold is reviewed and current permission is clear. This document is a reusable packet, not a record that anyone has been contacted or agreed to participate.

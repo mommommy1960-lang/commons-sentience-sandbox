@@ -13,7 +13,6 @@ This list tracks replies and follow-ups. It is not authorization to disclose pri
 - **Midwest Tongs / reptile suppliers:** No newer confirmed substantive reply in the checked context.
 - **Ada Lovelace Institute:** Automated acknowledgment only; no substantive reply confirmed.
 - **University of Surrey:** Prior response advised formal peer review; no newer confirmed reply in the checked context.
-- **Dr. Thomas Ainsworth:** Prior collaboration correspondence remains gated on registration/domain completion; no newer confirmed reply found.
 
 ## Review rule
 

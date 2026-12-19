@@ -40,7 +40,7 @@ Civic Continuum completed and visually checked a six-page preliminary intake cov
 
 **Ricky Yuan / Minewing:** electronics solutions and integrated manufacturing contact; current role is SAGE preliminary hardware-feasibility correspondence. A formal managerial title is unconfirmed. Correspondence does not establish endorsement, contracted development or completed assessment.
 
-[Public non-confidential SAGE feasibility brief](https://github.com/mommommy1960-lang/sage-situated-companion/blob/main/docs/PHASE1_FEASIBILITY_BRIEF_2026-10-14.md) · [Professional roles and affiliations](../civic-continuum/DR_THOMAS_REVIEW_DASHBOARD.md#professional-titles-roles-and-organizations--checked-october-14-2026)
+[Public non-confidential SAGE feasibility brief](https://github.com/mommommy1960-lang/sage-situated-companion/blob/main/docs/PHASE1_FEASIBILITY_BRIEF_2026-10-14.md) · [Professional roles and affiliations](../civic-continuum/GOVERNANCE_REVIEW_DASHBOARD.md#professional-titles-roles-and-organizations--checked-october-14-2026)
 
 Evidence level: completed documentation and correspondence; proposed hardware/prototype plan. SAGE is early-stage, not production-ready, safety-certified or authorized for manufacturing. The five-unit prototype is a planning request only. No paid work, procurement, tooling or fabrication was authorized. Supplier documents, raw correspondence, commercial terms and protected implementation remain private.
 
@@ -124,7 +124,7 @@ GitHub visitors can use the repository's **Watch** control and choose the notifi
 
 Public evidence map: https://github.com/mommommy1960-lang/commons-sentience-sandbox/blob/main/docs/civic-continuum/AI_GOVERNANCE_ACCOUNTABILITY_EVIDENCE_MAP_2026-09-21.md
 
-The map connects Mya P. Brown's dated work on authority and accountability to the original Commons record, the Charter of Human Advancement, bounded permission, revocation, refusal, immutable audit, safe-mode recovery, and Maya Node. It also maps the Commons record against seven governance areas publicly identified by Dr. Thomas Ainsworth. It separates human-authored source records, published principles, paper-stage mechanisms, tested software components, legacy drafts, and unverified claims. It does not disclose private schematics or patent-sensitive mechanisms and does not imply endorsement or partnership.
+The map connects Mya P. Brown's dated work on authority and accountability to the original Commons record, the Charter of Human Advancement, bounded permission, revocation, refusal, immutable audit, safe-mode recovery, and Maya Node. It also maps the Commons record against seven governance areas examined in the governance comparison. It separates human-authored source records, published principles, paper-stage mechanisms, tested software components, legacy drafts, and unverified claims. It does not disclose private schematics or patent-sensitive mechanisms and does not imply endorsement or partnership.
 
 ### Flux Drive / Aurora — falsification-first propulsion research
 

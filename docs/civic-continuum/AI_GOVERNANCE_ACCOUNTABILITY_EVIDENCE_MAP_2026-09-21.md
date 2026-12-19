@@ -75,9 +75,9 @@ The Commons archive repeatedly reaches the same core propositions through differ
 8. **Enforce the public/private boundary.** Public principles, bounded demonstrations, and reproducible evidence may be shared; credentials, patent-sensitive mechanisms, private schematics, and security details require controlled review.
 9. **Build bounded proof articles.** Advance claims through small, falsifiable tests with predeclared pass/fail criteria rather than end-state promises.
 
-## Direct alignment with Dr. Thomas Ainsworth's public statement
+## Comparison across seven governance areas
 
-In a public post reproduced in the September 2026 FlashCast interview, Dr. Ainsworth stated: **“Human authority and organizational accountability cannot be delegated to technology.”** The post describes seven practical areas. This table shows the corresponding Commons work without implying endorsement or a partnership.
+This table compares seven practical governance areas with the corresponding Commons work. No endorsement or partnership is implied.
 
 | Publicly stated area | Corresponding Commons work | Potential review exchange |
 |---|---|---|
@@ -92,7 +92,6 @@ In a public post reproduced in the September 2026 FlashCast interview, Dr. Ainsw
 ### What each side may offer
 
 - **The Commons Initiative:** original system architecture, dated governance records, lived institutional case analysis, consent/revocation mechanisms, falsification discipline, and implementable accountability controls.
-- **Dr. Ainsworth / the Institute:** potentially useful governance framing, advisory translation, board-facing language, institutional review perspective, and access to professional governance conversations—subject to verification of qualifications, engagements, and organizational status.
 - **Shared opportunity:** jointly examine a bounded governance problem, identify one missing control, and produce a reviewable comparison without transferring intellectual property or implying endorsement.
 
 ## What is genuinely demonstrated

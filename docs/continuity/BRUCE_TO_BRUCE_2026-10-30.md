@@ -68,7 +68,7 @@ Only exploratory conversations and founder-guided demos using synthetic informat
 - SAGE remains an active separate workstream.
 - SBDC portal submission receipt / eCenter exception confirmation remains pending; Gmail was expected source, and founder prefers written contact/no phone calls.
 - Hugging Face Deep Reinforcement Learning course certificate verification/submission remains pending.
-- Juan / JAUN and Dr. Thomas are separate stakeholders. Review existing notes and holds before outreach; do not claim any draft was sent unless there is a send receipt.
+- Juan / JAUN and the prospective reviewer are separate stakeholders. Review existing notes and holds before outreach; do not claim any draft was sent unless there is a send receipt.
 - Three local IT support inquiry emails were sent Oct 30 after explicit approval; no replies were confirmed at last check. Do not send duplicate follow-ups without checking Gmail/thread status and founder authorization.
 - User's device: Samsung Galaxy Tab A9. Keep instructions mobile-friendly and avoid asking for secrets.
 

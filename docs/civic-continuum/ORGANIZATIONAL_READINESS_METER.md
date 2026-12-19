@@ -1,8 +1,8 @@
-# Dr. Thomas Organizational Readiness Meter
+# Organizational Readiness Meter
 
 **As of:** November 18, 2026
 **Owner:** Mya P. Brown / Civic Continuum  
-**Purpose:** A falsifiable checklist for the three conditions identified by Dr. Thomas Ainsworth. This is not an endorsement, certification, or legal opinion.
+**Purpose:** A falsifiable checklist for the three conditions used for organizational preparation. This is not an endorsement, certification, or legal opinion.
 
 ## Scoring rule
 
@@ -66,7 +66,7 @@ Interest, a reply, a store account, a manuscript, or a working software test doe
 
 ## Supporting public evidence
 
-- [Civic Continuum reviewer dashboard](./DR_THOMAS_REVIEW_DASHBOARD.md)
+- [Civic Continuum reviewer dashboard](./GOVERNANCE_REVIEW_DASHBOARD.md)
 - [Public organizational verification](./ORGANIZATIONAL_VERIFICATION.md)
 - [Accountable Organizational Structure](./governance/ACCOUNTABLE_ORGANIZATIONAL_STRUCTURE.md)
 - [Public Contact, Correction, and Escalation Procedure](./governance/PUBLIC_CORRECTION_AND_CONTACT_PROCEDURE.md)

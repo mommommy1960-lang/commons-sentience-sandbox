@@ -20,7 +20,7 @@
 - SPL digest says “Amelia's children” overdue since Oct 14; eight other items due Oct 28 and Nov 12, including “Mobile suit Gundam Unicorn. 2” due Oct 28. Verify actual library account and renew/return.
 - LinkedIn digest reports an unread message from Austin Irvan. Read actual message before drafting a reply; no response sent.
 - Lower priority: job alerts, pet digest, Academia Mail, Instagram, Uber Cash, NYT.
-- Gmail was disabled by administrator; this is user-pasted summary only. No emails were sent or full threads read. Do not contact Dr. Thomas until prior hold is reviewed.
+- Gmail was disabled by administrator; this is user-pasted summary only. No emails were sent or full threads read. Do not contact the prospective reviewer until prior hold is reviewed.
 
 ## Flux Drive research continuity
 Latest detailed record: https://github.com/mommommy1960-lang/flux-drive-kernel/blob/main/research/FLUX-KERR-08-horizon-chart-calibration-patent-screen-2026-10-24-2356-PDT.md . It documents numerical Kerr equatorial geodesic time/azimuth integration and coordinate consistency checks, plus instrument-noise and prior-art caveats. It does not establish an engineered drive, FTL, physical experiment, patentability, or freedom to operate. Continue with off-equatorial Carter-Q≠0 geodesics, full energy accounting, measured sensor-noise gates, and official patent-family checks. Preserve negative findings.
@@ -36,4 +36,4 @@ No authenticated Gmail read/send tool was available. Do not claim to have read t
 2. Inspect Sage PR #11 current checks; decide whether optional bot config is needed. Keep no-cost FAQ path usable without an API key.
 3. Continue Maya Node case mapping and add only missing deletion/receipt tests; verify targeted CI.
 4. Founder handles authenticated hosted deletion and account-security/library actions; assistant must not claim those actions occurred.
-5. Keep business partner outreach on hold until previous correspondence is reviewed and mailbox access/recipient verified. No contact to Dr. Thomas until the hold is cleared.
+5. Keep business partner outreach on hold until previous correspondence is reviewed and mailbox access/recipient verified. No contact to the prospective reviewer until the hold is cleared.

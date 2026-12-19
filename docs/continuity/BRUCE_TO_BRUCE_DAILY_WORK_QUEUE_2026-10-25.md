@@ -45,7 +45,7 @@ This is based on the user-pasted email summary, not direct Gmail access. Gmail c
 - Indeed Costco Travel Reservation Agent and LinkedIn TikTok Customer Solutions Engineer alerts: review against current job needs and time budget.
 - Adopt-a-Pet saved-search digest: review only if relevant to current pet search.
 - Academia Mail, Instagram unread messages, Uber Cash, and NYT newsletter: low priority; no action unless the founder chooses.
-- No outreach to Dr. Thomas until the existing hold/previous correspondence is reviewed.
+- No outreach to the prospective reviewer until the existing hold/previous correspondence is reviewed.
 
 ## Maya Node current next actions
 1. Map DEL-01–08 and REC-01–10 in the deletion/receipt test plan against existing service tests; add only missing tests.

@@ -1,11 +1,11 @@
-# THE DR. THOMAS AINSWORTH GATE
+# ORGANIZATIONAL READINESS GATE
 
-> **Status reconciliation — October 14, 2026:** The September 15 scoreboard below is historical and superseded for current status by the [evidence-scored readiness meter](../civic-continuum/DR_THOMAS_ORGANIZATIONAL_READINESS_METER.md) and [organizational verification page](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md). Their documented score is **15/18**, not the older 60% indicator. This session inspected those records; it did not independently re-test registrar control, email delivery or official registration. Domain/contact and governance documentation exist. State acceptance, UBI and required business licensing remain open. Do not interpret 83% documentation completion as legal formation or adviser approval. Dr. Thomas's next email remains held. Historical fees and funding estimates below must be rechecked before any transaction. The earlier checklist remains preserved below; do not use it as the current execution queue.
+> **Status reconciliation — October 14, 2026:** The September 15 scoreboard below is historical and superseded for current status by the [evidence-scored readiness meter](../civic-continuum/ORGANIZATIONAL_READINESS_METER.md) and [organizational verification page](../civic-continuum/ORGANIZATIONAL_VERIFICATION.md). Their documented score is **15/18**, not the older 60% indicator. This session inspected those records; it did not independently re-test registrar control, email delivery or official registration. Domain/contact and governance documentation exist. State acceptance, UBI and required business licensing remain open. Do not interpret 83% documentation completion as legal formation or adviser approval. the next email remains held. Historical fees and funding estimates below must be rechecked before any transaction. The earlier checklist remains preserved below; do not use it as the current execution queue.
 
 
 > **Priority business-readiness objective**
 >
-> Dr. Thomas Ainsworth wrote that he would be pleased to revisit discussion after The Commons Initiative's **formal business registration, domain infrastructure, and accountable organizational structure** are completed and independently verifiable.
+> Further discussion was deferred until The Commons Initiative's **formal business registration, domain infrastructure, and accountable organizational structure** are completed and independently verifiable.
 
 **Owner:** Mya P. Brown  
 **Started:** 2026-09-15  
@@ -18,7 +18,7 @@
 
 `[████████████░░░░░░░░] 60% DOCUMENTATION/INFRASTRUCTURE TARGET`
 
-This percentage is a project-management indicator, **not** a legal-completion percentage and not a prediction that Dr. Ainsworth will collaborate. It moves only when evidence below is completed.
+This percentage is a project-management indicator, **not** a legal-completion percentage and not a prediction that a collaboration will follow. It moves only when evidence below is completed.
 
 ### Gate A — Formal business registration  🔴 BLOCKED BY FILING FUNDS
 
@@ -85,17 +85,17 @@ Official source: https://www.sos.wa.gov/corporations-charities/business-entities
 - [ ] Verification page contains no unsupported claims
 - [ ] Final outsider test: verify every material claim without private access
 
-### Gate E — Return to Dr. Thomas Ainsworth  ⬜ DO NOT SEND YET
+### Gate E — Review outreach hold  ⬜ DO NOT SEND YET
 
 Only after A–D pass:
 
 - [ ] Prepare one concise follow-up
 - [ ] State that the requested organizational formation work is complete
 - [ ] Provide official verification page
-- [ ] Invite him to independently verify it
+- [ ] Invite an authorized reviewer to independently verify it
 - [ ] Ask to revisit whether there is a basis for discussion regarding mutual alignment
 
-**Do not:** send repeated technical pitches while this gate remains incomplete; imply a partnership; imply endorsement; describe his response as acceptance.
+**Do not:** send repeated technical pitches while this gate remains incomplete; imply a partnership; imply endorsement; describe correspondence as acceptance.
 
 ---
 
@@ -121,4 +121,4 @@ Only after A–D pass:
 
 ## Update protocol
 
-Update this file whenever a Dr. Thomas Ainsworth Gate item materially changes. Every update should include the evidence or public reference that caused the status change. This file is the single visible readiness scoreboard for this objective.
+Update this file whenever an organizational readiness item materially changes. Every update should include the evidence or public reference that caused the status change. This file is the single visible readiness scoreboard for this objective.
